@@ -2,6 +2,16 @@
 
 **DiskPulse** — быстрый нативный анализатор занятого пространства на диске и безопасный чистильщик кэшей для Windows. Построен на **Tauri v2**, **Rust** и **React 19**.
 
+> **[Скачать DiskPulse v1.0.0 для Windows x64 (.exe)](https://github.com/Inexc/DiskPulse/releases/latest)**
+
+## Скриншоты
+
+### Анализ диска (Treemap + Проводник)
+![Анализ диска DiskPulse](docs/screenshots/analyzer.png)
+
+### Безопасная очистка кэшей
+![Очистка кэшей DiskPulse](docs/screenshots/cleaner.jpg)
+
 ## Основные возможности
 
 ### 1. Анализ диска (Squarified Treemap + Проводник)
